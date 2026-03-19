@@ -1,0 +1,5 @@
+print("-----------------------------------------")
+print("  HP PROBOOK 440 G11 - AMBIENTE ATIVO    ")
+print("-----------------------------------------")
+nome = input("Digite seu nome: ")
+print(f"Boa, {nome}! Seu primeiro código no Linux rodou liso.")
