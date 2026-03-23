@@ -1,0 +1,5 @@
+frase = input ("Digite uma frase: ")
+caracter = input ("Digite uma letra desejada: ")
+print (frase)
+print (caracter)
+print (frase.lower().count(caracter.lower()))
