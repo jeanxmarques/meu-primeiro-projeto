@@ -8,4 +8,4 @@ for i in range (0,3):
 print ("\nOs produtos cadastrados são: ")
 
 for prod,preco in produto.items():
-    print (f"{prod} = {preco:.2f}")
+    print (f"{prod} = R$ {preco:.2f}")    
